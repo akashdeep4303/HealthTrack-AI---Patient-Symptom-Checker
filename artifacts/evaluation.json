@@ -1,0 +1,422 @@
+{
+  "algorithm": "logistic_regression",
+  "solver": "lbfgs",
+  "seed": 42,
+  "samples": 960,
+  "training_samples": 720,
+  "test_samples": 240,
+  "symptom_count": 36,
+  "condition_count": 12,
+  "test_size": 0.25,
+  "n_per_class": 80,
+  "test_accuracy": 0.9833,
+  "test_macro_f1": 0.9833,
+  "per_class": [
+    {
+      "condition": "Acid reflux",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "condition": "Acute bronchitis",
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9474,
+      "support": 20
+    },
+    {
+      "condition": "Allergic rhinitis",
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9744,
+      "support": 20
+    },
+    {
+      "condition": "Asthma",
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1": 0.9524,
+      "support": 20
+    },
+    {
+      "condition": "Common cold",
+      "precision": 0.9524,
+      "recall": 1.0,
+      "f1": 0.9756,
+      "support": 20
+    },
+    {
+      "condition": "Dehydration",
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9744,
+      "support": 20
+    },
+    {
+      "condition": "Gastroenteritis",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "condition": "Influenza",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "condition": "Iron-deficiency anemia",
+      "precision": 0.9524,
+      "recall": 1.0,
+      "f1": 0.9756,
+      "support": 20
+    },
+    {
+      "condition": "Migraine",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "condition": "Sinusitis",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "condition": "Urinary tract infection",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    }
+  ],
+  "top_confusions": [
+    {
+      "actual": "Acute bronchitis",
+      "predicted": "Asthma",
+      "count": 2
+    },
+    {
+      "actual": "Allergic rhinitis",
+      "predicted": "Common cold",
+      "count": 1
+    },
+    {
+      "actual": "Dehydration",
+      "predicted": "Iron-deficiency anemia",
+      "count": 1
+    }
+  ],
+  "top_symptoms": [
+    {
+      "condition": "Acid reflux",
+      "symptoms": [
+        {
+          "name": "sour taste",
+          "coefficient": 1.8625
+        },
+        {
+          "name": "regurgitation",
+          "coefficient": 1.6714
+        },
+        {
+          "name": "chest pain",
+          "coefficient": 1.5298
+        },
+        {
+          "name": "heartburn",
+          "coefficient": 1.5139
+        },
+        {
+          "name": "facial pain",
+          "coefficient": -0.0228
+        }
+      ]
+    },
+    {
+      "condition": "Acute bronchitis",
+      "symptoms": [
+        {
+          "name": "productive cough",
+          "coefficient": 2.2349
+        },
+        {
+          "name": "fatigue",
+          "coefficient": 1.7964
+        },
+        {
+          "name": "shortness of breath",
+          "coefficient": 1.7753
+        },
+        {
+          "name": "chest tightness",
+          "coefficient": 1.5845
+        },
+        {
+          "name": "cough",
+          "coefficient": 1.5488
+        }
+      ]
+    },
+    {
+      "condition": "Allergic rhinitis",
+      "symptoms": [
+        {
+          "name": "itchy eyes",
+          "coefficient": 2.1601
+        },
+        {
+          "name": "watery eyes",
+          "coefficient": 1.6574
+        },
+        {
+          "name": "runny nose",
+          "coefficient": 1.3446
+        },
+        {
+          "name": "sneezing",
+          "coefficient": 1.1789
+        },
+        {
+          "name": "congestion",
+          "coefficient": 1.1118
+        }
+      ]
+    },
+    {
+      "condition": "Asthma",
+      "symptoms": [
+        {
+          "name": "wheezing",
+          "coefficient": 2.0601
+        },
+        {
+          "name": "chest tightness",
+          "coefficient": 1.5023
+        },
+        {
+          "name": "shortness of breath",
+          "coefficient": 1.1876
+        },
+        {
+          "name": "cough",
+          "coefficient": 1.0876
+        },
+        {
+          "name": "dry mouth",
+          "coefficient": 0.0723
+        }
+      ]
+    },
+    {
+      "condition": "Common cold",
+      "symptoms": [
+        {
+          "name": "sore throat",
+          "coefficient": 2.2008
+        },
+        {
+          "name": "sneezing",
+          "coefficient": 1.4494
+        },
+        {
+          "name": "runny nose",
+          "coefficient": 1.3699
+        },
+        {
+          "name": "cough",
+          "coefficient": 1.3582
+        },
+        {
+          "name": "congestion",
+          "coefficient": 1.3002
+        }
+      ]
+    },
+    {
+      "condition": "Dehydration",
+      "symptoms": [
+        {
+          "name": "dry mouth",
+          "coefficient": 2.2236
+        },
+        {
+          "name": "increased thirst",
+          "coefficient": 1.9562
+        },
+        {
+          "name": "dizziness",
+          "coefficient": 1.3299
+        },
+        {
+          "name": "fatigue",
+          "coefficient": 1.0517
+        },
+        {
+          "name": "headache",
+          "coefficient": 0.7752
+        }
+      ]
+    },
+    {
+      "condition": "Gastroenteritis",
+      "symptoms": [
+        {
+          "name": "abdominal pain",
+          "coefficient": 1.6642
+        },
+        {
+          "name": "nausea",
+          "coefficient": 1.5022
+        },
+        {
+          "name": "fever",
+          "coefficient": 1.4823
+        },
+        {
+          "name": "diarrhea",
+          "coefficient": 1.3567
+        },
+        {
+          "name": "vomiting",
+          "coefficient": 1.2648
+        }
+      ]
+    },
+    {
+      "condition": "Influenza",
+      "symptoms": [
+        {
+          "name": "chills",
+          "coefficient": 1.9195
+        },
+        {
+          "name": "cough",
+          "coefficient": 1.4896
+        },
+        {
+          "name": "body aches",
+          "coefficient": 1.4762
+        },
+        {
+          "name": "fever",
+          "coefficient": 1.43
+        },
+        {
+          "name": "headache",
+          "coefficient": 1.1691
+        }
+      ]
+    },
+    {
+      "condition": "Iron-deficiency anemia",
+      "symptoms": [
+        {
+          "name": "pale skin",
+          "coefficient": 2.43
+        },
+        {
+          "name": "shortness of breath",
+          "coefficient": 1.7844
+        },
+        {
+          "name": "dizziness",
+          "coefficient": 1.5406
+        },
+        {
+          "name": "fatigue",
+          "coefficient": 1.1295
+        },
+        {
+          "name": "headache",
+          "coefficient": 0.9138
+        }
+      ]
+    },
+    {
+      "condition": "Migraine",
+      "symptoms": [
+        {
+          "name": "visual disturbances",
+          "coefficient": 1.8401
+        },
+        {
+          "name": "sound sensitivity",
+          "coefficient": 1.6398
+        },
+        {
+          "name": "light sensitivity",
+          "coefficient": 1.5949
+        },
+        {
+          "name": "nausea",
+          "coefficient": 1.4251
+        },
+        {
+          "name": "headache",
+          "coefficient": 1.1061
+        }
+      ]
+    },
+    {
+      "condition": "Sinusitis",
+      "symptoms": [
+        {
+          "name": "postnasal drip",
+          "coefficient": 2.0344
+        },
+        {
+          "name": "facial pain",
+          "coefficient": 1.8552
+        },
+        {
+          "name": "congestion",
+          "coefficient": 1.4638
+        },
+        {
+          "name": "headache",
+          "coefficient": 1.4432
+        },
+        {
+          "name": "runny nose",
+          "coefficient": 1.3778
+        }
+      ]
+    },
+    {
+      "condition": "Urinary tract infection",
+      "symptoms": [
+        {
+          "name": "burning urination",
+          "coefficient": 2.0525
+        },
+        {
+          "name": "pelvic pain",
+          "coefficient": 2.0416
+        },
+        {
+          "name": "frequent urination",
+          "coefficient": 1.9405
+        },
+        {
+          "name": "increased thirst",
+          "coefficient": 0.0191
+        },
+        {
+          "name": "body aches",
+          "coefficient": -0.0282
+        }
+      ]
+    }
+  ],
+  "sampling": "Each synthetic case keeps at least half of its condition profile (minimum two symptoms). About 35% add one unrelated symptom and about 10% add two.",
+  "limitation": "Scores are from a held-out slice of the synthetic dataset. They do not measure how the model would do with real patients.",
+  "trained_at": "2026-11-27T13:43:35+00:00"
+}

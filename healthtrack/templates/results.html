@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Results · HealthTrack AI{% endblock %}
+{% block body_class %}page-results{% endblock %}
+{% block content %}
+<section class="results-panel">
+  <p class="eyebrow"><span></span> Assessment results</p>
+  <div id="results-root" aria-live="polite">
+    <p class="lede">Loading the symptom check…</p>
+  </div>
+</section>
+<section class="saved-panel">
+  <div class="saved-heading">
+    <div>
+      <p class="card-kicker">History</p>
+      <h2>Saved results</h2>
+    </div>
+    <span class="saved-count" id="saved-count">0</span>
+  </div>
+  <div id="saved-list">
+    <p class="hint">Loading saved results…</p>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/dom.js"></script>
+<script src="/static/js/results.js"></script>
+{% endblock %}

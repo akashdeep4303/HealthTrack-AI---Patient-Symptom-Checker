@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block title %}Symptom check · HealthTrack AI{% endblock %}
+{% block body_class %}page-home{% endblock %}
+{% block content %}
+<div class="home-shell">
+  <section class="hero-copy">
+    <p class="eyebrow"><span></span> Symptom assessment</p>
+    <h1>Read the <em>signal</em> in what you feel.</h1>
+    <p class="lede">Describe how you feel and explore which conditions are closest to your symptoms. It takes less than a minute.</p>
+
+    <div class="trust-row" aria-label="Privacy and model information">
+      <div class="trust-item">
+        <span class="trust-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.8-2.9 8.1-7 10-4.1-1.9-7-5.2-7-10V6l7-3zM9 12l2 2 4-4" /></svg>
+        </span>
+        <span><b>Private by design</b><small>No account needed</small></span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M7 15l3-4 3 2 5-7" /></svg>
+        </span>
+        <span><b>Demo model</b><small id="model-summary">Loading details…</small></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="check-card" aria-label="Symptom entry">
+    <div class="card-heading">
+      <span class="step-dot">01</span>
+      <div>
+        <p class="card-kicker">Start here</p>
+        <h2>What are you feeling?</h2>
+      </div>
+    </div>
+
+    <form id="symptom-form" novalidate>
+      <label for="symptom-input">Your symptoms</label>
+      <p class="hint" id="symptom-hint">Add at least one symptom. Type a word and press Enter. Add up to 20.</p>
+      <div class="entry">
+        <div class="input-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6" /><path d="M16 16l5 5" /></svg>
+          <input id="symptom-input" name="symptom" list="symptom-list" placeholder="Search symptoms..." autocomplete="off" aria-describedby="symptom-hint">
+          <datalist id="symptom-list"></datalist>
+        </div>
+        <button type="button" id="add-symptom" class="button button-add" aria-label="Add symptom">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+        </button>
+      </div>
+
+      <div class="chips-wrap">
+        <div id="chips" class="chips" aria-live="polite">
+          <p id="chips-empty" class="chips-empty">No symptoms added yet</p>
+        </div>
+      </div>
+
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+
+      <div class="example-block">
+        <span>Try an example</span>
+        <div class="example-actions">
+          <button type="button" id="example-clear">Allergy symptoms</button>
+          <button type="button" id="example-vague">One vague symptom</button>
+          <button type="button" id="example-weak">Vague pair</button>
+        </div>
+      </div>
+
+      <button type="submit" class="button button-primary submit-button" id="submit-check">
+        <span>Check symptoms</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5" /></svg>
+      </button>
+    </form>
+  </section>
+</div>
+
+<aside class="disclaimer" role="note">
+  <span class="disclaimer-mark" aria-hidden="true">i</span>
+  <div>
+    <strong>Not a diagnosis.</strong>
+    <p>The model uses invented cases. Discuss any concerning symptoms with a clinician, especially if they are severe, sudden, or getting worse.</p>
+  </div>
+</aside>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/dom.js"></script>
+<script src="/static/js/check.js"></script>
+{% endblock %}
