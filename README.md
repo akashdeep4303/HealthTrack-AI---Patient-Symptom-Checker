@@ -2,6 +2,8 @@
 
 ![HealthTrack AI symptom-checker homepage](artifacts/homepage.png)
 
+[Watch the app demo video](short_demo_video.mp4)
+
 HealthTrack AI is a fictional symptom checker. A person enters symptoms and a small model, trained only on invented cases, suggests conditions from that dataset along with its probability. It is not a diagnosis and it is not medical advice.
 
 ## Run the app
@@ -208,7 +210,7 @@ tests/                      pytest suite
 
 ## Demo outline
 
-Record a screen share with your webcam on, about five to eight minutes.
+The recorded walkthrough is available here: [Watch the demo video](short_demo_video.mp4).
 
 1. Start the app and show the disclaimer on the symptom form.
 2. Submit with no symptoms and show the validation message. Mention the same check exists in `PredictRequest` in `healthtrack/schemas.py`.
