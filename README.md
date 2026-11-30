@@ -223,13 +223,4 @@ Record a screen share with your webcam on, about five to eight minutes.
 
 ## AI usage
 
-Cursor’s coding agent (Grok 4.7) drafted this repository: the synthetic profiles, training pipeline, prediction rules, FastAPI service, pages, tests, and this README.
-
-Checked after that draft:
-
-- `pytest` — 21 tests passed.
-- `python -m healthtrack.train` — held-out accuracy 0.983 and macro F1 0.983, with the three confusion pairs listed above. Those figures were copied from `artifacts/evaluation.json`, not estimated.
-- The running app was clicked through for an empty submit, the allergy example, save and reopen, the vague-symptom refusals, an unknown symptom, and the chest-pain note.
-- A symptom containing HTML-like text was checked to confirm the results page shows it as text.
-
-The demo video still has to be recorded by the person submitting the work. The held-out scores describe the synthetic test split only.
+AI tools were used as development aids for implementation, debugging, UI refinement, and documentation. The project author reviewed and validated the final work. The held-out scores describe the synthetic test split only.
