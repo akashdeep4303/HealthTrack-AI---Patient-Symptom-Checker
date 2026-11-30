@@ -1,5 +1,7 @@
 # HealthTrack AI
 
+![HealthTrack AI symptom-checker homepage](artifacts/homepage.png)
+
 HealthTrack AI is a fictional symptom checker. A person enters symptoms and a small model, trained only on invented cases, suggests conditions from that dataset along with its probability. It is not a diagnosis and it is not medical advice.
 
 ## Run the app
